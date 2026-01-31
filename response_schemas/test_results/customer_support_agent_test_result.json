@@ -1,0 +1,26 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697d7679066158e77fde51d7",
+  "test_message": "How can I get started with your platform?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-31T03:27:49.634313",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I couldn't find information in the knowledge base regarding how to get started with our platform. Please let me know if you have any specific questions or need assistance with a particular aspect of getting started.",
+      "sources_used": [],
+      "confidence": 0.0,
+      "follow_up_suggestions": [
+        "What features are you most interested in?",
+        "Do you need help with account creation or setup?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-07-04T14:17:02Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"I'm sorry, but I couldn't find information in the knowledge base regarding how to get started with our platform. Please let me know if you have any specific questions or need assistance with a particular aspect of getting started.\",\n    \"sources_used\": [],\n    \"confidence\": 0.0,\n    \"follow_up_suggestions\": [\"What features are you most interested in?\", \"Do you need help with account creation or setup?\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-07-04T14:17:02Z\"\n  }\n}"
+}

@@ -1,0 +1,60 @@
+{
+  "workflow_type": "single_agent",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input",
+      "position": { "x": 100, "y": 200 }
+    },
+    {
+      "id": "support_agent",
+      "type": "Agent",
+      "label": "Customer Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "697d7679066158e77fde51d7",
+      "position": { "x": 400, "y": 200 }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Response",
+      "nodeCategory": "end",
+      "position": { "x": 700, "y": 200 }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "support_agent"
+    },
+    {
+      "source": "support_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "697d7679066158e77fde51d7",
+      "name": "Customer Support Agent",
+      "type": "Single",
+      "description": "Answers customer queries by searching website knowledge base, provides accurate responses based on company content, maintains conversational context across messages",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "697d7669fd1daac38e53c1c8",
+      "rag_name": "websitecontentkbru1x"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "697d7669fd1daac38e53c1c8",
+      "name": "Website Content KB",
+      "collection_name": "websitecontentkbru1x",
+      "description": "Customer support website content for answering queries"
+    }
+  ]
+}

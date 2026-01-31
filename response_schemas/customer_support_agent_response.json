@@ -1,0 +1,58 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697d7679066158e77fde51d7",
+  "agent_purpose": "assistant",
+  "description": "Knowledge base powered customer support agent that answers queries based on website content",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources_used": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I was not able to find information related to your query in the available knowledge base. If you can provide more details or clarify your request, I'd be happy to assist further.",
+      "sources_used": [],
+      "confidence": 0.5,
+      "follow_up_suggestions": [
+        "Can you specify the topic or product you need help with?",
+        "Do you have a specific question about our services?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-16T02:33:38Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-31T03:28:12.421237",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I was not able to find information related to your query in the available knowledge base. If you can provide more details or clarify your request, I'd be happy to assist further.",
+      "sources_used": [],
+      "confidence": 0.5,
+      "follow_up_suggestions": [
+        "Can you specify the topic or product you need help with?",
+        "Do you have a specific question about our services?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-16T02:33:38Z"
+    }
+  }
+}
